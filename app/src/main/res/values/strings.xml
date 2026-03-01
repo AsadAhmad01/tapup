@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Gesture Bridge Launcher</string>
+    <string name="accessibility_service_label">Gesture Bridge - Lock Screen</string>
+    <string name="accessibility_service_description">This service is required ONLY to lock the screen when you double tap. It does not read your content, observe your actions, or access your personal data.</string>
+</resources>
